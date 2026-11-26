@@ -1,0 +1,160 @@
+/* ===== Общие стили ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+  padding: 20px;
+}
+
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== Шапка и навигация по месяцам ===== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  color: #4f46e5;
+}
+
+.month-nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+#monthTitle {
+  min-width: 160px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: #4f46e5;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #4338ca;
+}
+
+/* ===== Форма добавления ===== */
+.add-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.add-form input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+}
+
+.add-form input:focus {
+  border-color: #4f46e5;
+}
+
+/* ===== Таблица привычек ===== */
+.table-wrap {
+  overflow-x: auto; /* прокрутка, если дней много */
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th, td {
+  border: 1px solid #e2e8f0;
+  text-align: center;
+  padding: 6px;
+  min-width: 30px;
+  font-size: 13px;
+}
+
+th {
+  background: #f8fafc;
+}
+
+/* Первый столбец: название привычки */
+.habit-name {
+  text-align: left;
+  min-width: 160px;
+  font-weight: 600;
+  padding-left: 10px;
+}
+
+/* Клетка дня */
+.cell {
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.cell:hover {
+  background: #e0e7ff;
+}
+
+.cell.done {
+  background: #22c55e;
+  color: #fff;
+}
+
+/* Сегодняшний день */
+th.today {
+  background: #4f46e5;
+  color: #fff;
+}
+
+/* Столбец серии */
+.streak {
+  font-weight: 700;
+  color: #ea580c;
+  min-width: 70px;
+}
+
+/* Кнопка удаления */
+.del-btn {
+  background: #ef4444;
+  padding: 4px 8px;
+  font-size: 12px;
+}
+
+.del-btn:hover {
+  background: #dc2626;
+}
+
+/* ===== Статистика ===== */
+.pct {
+  font-weight: 700;
+  color: #4f46e5;
+  min-width: 60px;
+}
